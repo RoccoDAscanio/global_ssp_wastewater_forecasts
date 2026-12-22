@@ -1,11 +1,14 @@
 This is a script for forecasting global wastewater flows for SSPs 1-5 based on socioeconomic indicators
 
 (1) The input data files are in the "Input" directory
+
 (2) The data processing is performed by runnning "main.m"
+
 (3) Running "main.m" prints two result files; 
+
 (4) "regression_inputs.xlsx" contains the compiled data from the "Input" directory which is fed to the multiple linear regression
-(5) "global_wastewater_forecasting_results.xlsx" contains the SSP-dependent global (133 countries, listed below) forecast results for wastewater production, collection, and treatment, 
-as defined by Jones et al. (2021) (https://doi.org/10.5194/essd-13-237-2021) in [m3 yr-1]
+
+(5) "global_wastewater_forecasting_results.xlsx" contains the SSP-dependent global (133 countries, listed below) forecast results for wastewater production, collection, and treatment, as defined by Jones et al. (2021) (https://doi.org/10.5194/essd-13-237-2021) in [m3 yr-1]
 
 
 Countries included in the "global" forecast (n=133):

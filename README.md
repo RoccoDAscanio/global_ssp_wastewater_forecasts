@@ -143,3 +143,11 @@ Countries included in the "global" forecast (n=133):
 'Yemen'
 'Zambia'
 'Zimbabwe'
+
+## Citation ##
+If you use this code or data, please cite this repository:
+
+D'Ascanio, R., et al. (2026). *global_ssp_wastewater_forecasts* (v1.0.0). Zenodo.
+
+A paper describing this work is in preparation. See the GitHub
+repository for the latest citation.
